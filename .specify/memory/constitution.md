@@ -84,8 +84,8 @@ the data looks the way it does.
 
 ### V. Peer Review - Nothing Reaches Production Without Review
 
-Every change to `main` MUST arrive via a pull request approved by at least one reviewer who is
-not the author. Direct pushes to `main` MUST be blocked by branch protection, and the Jenkins
+Every change to `master` MUST arrive via a pull request approved by at least one reviewer who is
+not the author. Direct pushes to `master` MUST be blocked by branch protection, and the Jenkins
 pull request check MUST be a required status check. Reviewers MUST verify compliance with this
 constitution, that automated tests exist for the change, and that CI is green. Emergency
 changes are not exempt: they MUST still be reviewed, and may be reviewed after deployment only
@@ -207,8 +207,8 @@ be justified in the plan's Complexity Tracking table.
   managed identity `ctam-{env}-mi`.
 - The GitHub team `@hmcts/ctam` MUST be the code owner in `CODEOWNERS` and the Backstage owner
   group in `catalog-info.yaml`.
-- The default branch is `main`. Pipeline and workflow files copied from HMCTS templates MUST
-  be adjusted from `master` to `main`.
+- The default branch is `master`. Pipeline and workflow files copied from HMCTS templates MUST
+  target `master`; any that reference `main` MUST be adjusted.
 
 ### Infrastructure and deployment
 
@@ -290,4 +290,4 @@ Complexity Tracking table. The constitution MUST be reviewed at least once every
 and the review outcome recorded in the pull request or a `specs/` note, even if no change is
 made.
 
-**Version**: 1.1.0 | **Ratified**: 2026-09-18 | **Last Amended**: 2026-09-22
+**Version**: 1.2.0 | **Ratified**: 2026-09-18 | **Last Amended**: 2026-12-23
